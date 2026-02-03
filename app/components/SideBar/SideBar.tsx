@@ -1,12 +1,7 @@
-import { NavLink } from "react-router";
 import { useState } from "react";
 import "./Sidebar.css";
-
-interface MenuItem {
-  nombre: string;
-  enlace: string;
-  icono?: string;
-}
+import Santiago from "./images/santiago.png"
+import Cesar from "./images/cesar.png"
 
 interface User {
   id: number;
@@ -17,6 +12,7 @@ interface User {
   git: string;
   desc: string;
   icon: string;
+  imageUrl?: string;
 }
 
 function Sidebar() {
@@ -26,23 +22,26 @@ function Sidebar() {
   const users: User[] = [
     { 
       id: 1, 
-      name: "Juan Pérez", 
+      name: "Santiago Duque", 
       role: "Administrador", 
-      email: "juan.perez@email.com",
-      telefono: "3148902399",
-      git: "github.com/juanperez",
+      email: "santiago.duquer@autonoma.edu.co",
+      telefono: "3217008773",
+      git: "github.com/SDquue28",
       desc: "Administrador del sistema",
-      icon: "👨‍💼"
+      icon: "👨‍💼",
+      imageUrl: Santiago
     },
     { 
       id: 2, 
-      name: "María López", 
+      name: "Cesar David Arias", 
       role: "Usuario", 
-      email: "maria.lopez@email.com",
-      git: "github.com/marialopez",
+      email: "cesar.ariasp@autonoma.edu.co",
+      git: "github.com/elcesar172006",
       desc: "Usuario del sistema",
       telefono: "3116355586",
-      icon: "👩‍💼"
+      icon: "👩‍💼",
+      imageUrl: Cesar
+      
     }
   ];
 
@@ -58,14 +57,14 @@ function Sidebar() {
               className={`user-badge user-1 ${selectedUser === 1 ? 'active' : ''}`}
               onClick={() => setSelectedUser(1)}
             >
-              Per1
+              Persona 1
             </button>
             <span className="separator"> | </span>
             <button 
               className={`user-badge user-2 ${selectedUser === 2 ? 'active' : ''}`}
               onClick={() => setSelectedUser(2)}
             >
-              Per2
+              Persona 2
             </button>
           </h2>
         </div>
@@ -74,7 +73,19 @@ function Sidebar() {
         <div className="selected-user-profile">
           {/* Circle with person icon */}
           <div className="profile-circle">
-            <span className="profile-icon">{currentUser.icon}</span>
+            {currentUser.imageUrl ? (
+              <img 
+                src={currentUser.imageUrl} 
+                alt={currentUser.name}
+                className="profile-image"
+                onError={(e) => {
+                  // Fallback to icon if image fails to load
+                  e.currentTarget.style.display = 'none';
+                }}
+              />
+            ) : (
+              <span className="profile-icon">{currentUser.icon}</span>
+            )}
           </div>
           
           {/* User info */}

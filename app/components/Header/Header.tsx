@@ -4,8 +4,8 @@ import "./Header.css";
 function Header() {
     let menu = [
         { nombre: "INICIO", enlace: "." },
-        { nombre: "IMC", enlace: "segundo-menu" },
-        { nombre: "PPT", enlace: "tercer-menu" }
+        { nombre: "IMC", enlace: "IMC" },
+        { nombre: "PPT", enlace: "PPT" }
     ]
     return (
         <header>

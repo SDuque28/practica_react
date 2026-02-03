@@ -19,12 +19,6 @@ header nav ul {
   padding: 0;
 }
 
-body {
-  margin: 0;
-  padding: 0;
-  background-color: #ffffec;
-}
-
 header nav ul li a {
   color: #ffffec;
   font-weight: 500;
