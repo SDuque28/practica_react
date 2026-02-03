@@ -6,35 +6,35 @@ const Inicio: React.FC = () => {
   const preguntasYRespuestas = [
     {
       pregunta: "¿Qué es React?",
-      respuesta: "React es una biblioteca de JavaScript para construir interfaces de usuario."
+      respuesta: "React es una biblioteca de javascript creada por Facebook para construir interfaces de usuario son interactivas y eficientes permitiendo crear componentes reutilizables para aplicaciones web y móviles."
     },
     {
       pregunta: "¿Qué es la arquitectura de componentes?",
-      respuesta: "La arquitectura de componentes es un enfoque para construir aplicaciones dividiendo la interfaz en componentes reutilizables."
+      respuesta: "La arquitectura de componentes o más conocida como cba es un enfoque de diseño de Software que construye aplicaciones ensamblando piezas modulares y reutilizables e independientes denominadas componentes."
     },
     {
       pregunta: "¿Qué es el proceso de transpilación?",
-      respuesta: "El proceso de transpilación convierte código de un lenguaje a otro, como de TypeScript a JavaScript."
+      respuesta: "La transpilación es el proceso de convertir código fuente escrito en un lenguaje de programación a otro lenguaje de programación que tiene un nivel de abstracción similar."
     },
     {
       pregunta: "¿Qué es JSX?",
-      respuesta: "JSX es una sintaxis que permite escribir HTML dentro de JavaScript en React."
+      respuesta: "JSX es una extensión de sintaxis para JavaScript que permite escribir código similar a HTML dentro de archivos JavaScript, facilitando la creación de interfaces de usuario en React."
     },
     {
       pregunta: "¿Qué son los hooks?",
-      respuesta: "Los hooks son funciones que permiten usar estado y otras características de React en componentes funcionales."
+      respuesta: "Los hooks son funciones especiales en React que permiten usar el estado y otras características de React en componentes funcionales."
     },
     {
       pregunta: "¿Qué es VITE?",
-      respuesta: "VITE es una herramienta de construcción que mejora la experiencia de desarrollo con módulos ES nativos."
+      respuesta: "VITE es una herramienta de construcción y desarrollo rápido para aplicaciones web modernas que utiliza características nativas de los navegadores para ofrecer una experiencia de desarrollo más rápida y eficiente."
     },
     {
       pregunta: "¿Qué es el state?",
-      respuesta: "El state es un objeto que almacena datos que pueden cambiar en un componente de React."
+      respuesta: "El state es un objeto en React que almacena datos o información sobre el componente y puede cambiar con el tiempo, lo que provoca que el componente se vuelva a renderizar para reflejar esos cambios."
     },
     {
       pregunta: "¿Qué son los props?",
-      respuesta: "Los props son propiedades que se pasan a los componentes de React para personalizar su comportamiento."
+      respuesta: "Los props son propiedades que se pasan a los componentes de React para configurar su comportamiento o apariencia, permitiendo que los componentes sean reutilizables y personalizables."
     }
   ];
 
