@@ -140,10 +140,7 @@ export default function IMC() {
         <div className="bmi-results-section">
           <div className="bmi-score-card">
             <div className="bmi-score-header">
-              <h3 style={{
-    marginTop: 0,
-    marginBottom: '0.5rem'
-}}>Tu IMC</h3>
+              <h3 style={{marginTop: 0,marginBottom: '0.5rem'}}>Tu IMC</h3>
               <div className="bmi-value" style={{ color: getCurrentCategory().color }}>
                 {bmi}
               </div>

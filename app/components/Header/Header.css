@@ -39,16 +39,3 @@ header nav ul li a.active {
   font-weight: 600;
   box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
 }
-
-/* Active link indicator */
-header nav ul li a.active::after {
-  content: '';
-  position: absolute;
-  bottom: -5px;
-  left: 50%;
-  transform: translateX(-50%);
-  width: 6px;
-  height: 6px;
-  background-color: #fff;
-  border-radius: 50%;
-}
