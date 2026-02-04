@@ -1,5 +1,5 @@
 import { useState, useEffect } from "react";
-import "./IMC.css"; // We'll create this CSS file
+import "./IMC.css";
 
 export default function IMC() {
   const [height, setHeight] = useState<number>(170); // in cm

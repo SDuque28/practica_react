@@ -40,8 +40,9 @@ const Inicio: React.FC = () => {
 
   return (
     <div className="app-container">
-      <div className="questions-section">
-        <h2>Preguntas y Respuestas sobre React</h2>
+      <div className='app-containerHeader'>
+        <h1 style={{ marginTop: 0 }}>Preguntas y Respuestas sobre React</h1>
+      </div>
         <div className="questions-list">
           {preguntasYRespuestas.map((item, index) => (
             <div key={index} className="question-item">
@@ -50,7 +51,6 @@ const Inicio: React.FC = () => {
             </div>
           ))}
         </div>
-      </div>
     </div>
   );
 };
