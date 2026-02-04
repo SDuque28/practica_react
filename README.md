@@ -1,5 +1,7 @@
 # Práctica React - Interactive Web Applications
 
+- Created by: Santiago Duque Robledo y Cesar David Arias Posada
+
 A modern React application featuring interactive tools including a BMI Calculator, Rock-Paper-Scissors game, and educational content about React fundamentals.
 
 ## Table of Contents
