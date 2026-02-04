@@ -1,5 +1,8 @@
-nav ul {
-  display: inline-flex;
-  gap: 20px;
-  list-style: none;
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #ffffff;
+  &::-webkit-scrollbar {
+    display: none;
+  }
 }

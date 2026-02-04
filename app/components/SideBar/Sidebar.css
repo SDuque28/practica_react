@@ -1,0 +1,174 @@
+/* Import Montserrat font to match your header */
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600&display=swap');
+
+/* Sidebar container */
+.sidebar {
+  width: 350px;
+  height: 560px;
+  background: #222223d5;
+  color: #222223;
+  position: absolute;
+  top: var(--header-height, 77px);
+  right: 0;
+  z-index: 1000;
+  display: flex;
+  flex-direction: column;
+  font-family: 'Montserrat', sans-serif;
+  border-bottom-left-radius: 20px;
+}
+
+.sidebar-top-section {
+  padding: 1rem 1.8rem 0.6rem;
+}
+
+.users-header {
+  text-align: center;
+  margin-bottom: 1.5rem;
+}
+
+.users-title {
+  font-size: 1.4rem;
+  font-weight: 600;
+  color: #222223;
+  margin: 0;
+  letter-spacing: 0.5px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.user-badge {
+  padding: 0.5rem 1.2rem;
+  border-radius: 25px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  border: none;
+  cursor: pointer;
+  min-width: 80px;
+  text-align: center;
+  background: none;
+  color: #d8d1d1;
+}
+
+.user-badge:not(.active) {
+  background: rgba(255, 255, 255, 0.1);
+  color: rgba(255, 255, 255, 0.7);
+}
+
+.user-badge:hover:not(.active) {
+  background: rgba(255, 255, 255, 0.3);
+  color: white;
+  transform: translateY(-2px);
+}
+
+.user-badge.active {
+  background: #bcb4ff;
+  color: white;
+  box-shadow: 0 4px 12px rgba(102, 126, 234, 0.4);
+}
+
+.separator {
+  color: rgba(255, 255, 255, 0.7);
+  margin: 0 0.75rem;
+  font-weight: 300;
+}
+
+.selected-user-profile {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  margin: 1.5rem 0;
+  padding: 1rem;
+  background: rgba(255, 255, 255, 0.15);
+  border-radius: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.profile-circle {
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, rgba(255, 255, 255, 0.1) 0%, rgba(255, 255, 255, 0.05) 100%);
+  border: 4px solid;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 1rem;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.5);
+  position: relative;
+  transition: all 0.3s ease;
+  border-color: #d8d1d1;
+}
+
+.profile-circle img {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  object-fit: cover;
+}
+.profile-icon {
+  font-size: 1rem;
+  filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.3));
+}
+
+/* Profile info */
+.profile-info {
+  width: 100%;
+}
+
+.profile-name {
+  font-size: 1.4rem;
+  font-weight: 800;
+  color: #fafafa;
+  margin: 0.5rem 0;
+}
+
+.profile-role {
+  font-size: 0.9rem;
+  color: #d8d1d1;
+  margin: 0.1rem 0;
+  background: rgba(255, 255, 255, 0.1);
+  padding: 0.3rem 1rem;
+  border-radius: 15px;
+  display: inline-block;
+}
+
+.profile-email {
+  font-size: 0.8rem;
+  color: #eff3f398;
+  margin: 0.5rem 0;
+  word-break: break-all;
+}
+
+.user-stats {
+  padding-top: 0.75rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.stat-item {
+  display: flex;
+  justify-content: flex-start;
+  gap: 20px;
+  font-size: 1rem;
+}
+
+.stat-label {
+  color: #ececec;
+}
+
+.stat-value {
+  color: white;
+  font-weight: 600;
+}
+
+.desc-item {
+  display: flex;
+  align-items: left;
+  font-size: 1rem;
+  font-weight: 500;
+  margin-top: 0.5rem;
+  justify-content: left;
+  color: white;
+}
